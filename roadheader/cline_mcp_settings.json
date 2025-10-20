@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "git": {
+      "command": "python",
+      "args": ["-m", "mcp_server_git", "--repository", "d:/developer/WorkSpace/Company/React/roadheader/.mcp/git-server"]
+    }
+  }
+}
